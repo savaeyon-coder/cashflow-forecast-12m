@@ -1,0 +1,11 @@
+name,direction,amount,frequency,start_month,end_month
+Monthly retainer - Client A,inflow,1800,monthly,1,12
+Website project - Client B,inflow,2400,once,3,
+Brand project - Client C,inflow,3200,once,8,
+Rent and utilities,outflow,750,monthly,1,12
+Software subscriptions,outflow,90,monthly,1,12
+Accountant,outflow,150,quarterly,3,12
+Professional insurance,outflow,420,yearly,2,
+Income tax advance,outflow,2600,once,6,
+Income tax balance,outflow,2100,once,11,
+New laptop,outflow,1400,once,4,
